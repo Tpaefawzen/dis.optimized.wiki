@@ -1,2 +1,2 @@
 ## Every item within 3 letters
-.?!.*|.[*_]!
+    .?!.*|.[*_]!
